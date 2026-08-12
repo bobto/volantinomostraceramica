@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>65ª Mostra della Ceramica — Castellamonte, 22 agosto / 13 settembre 2026</title>
+<meta name="description" content="65ª Mostra Internazionale della Ceramica di Castellamonte, dal 22 agosto al 13 settembre 2026. Sedi espositive, programma degli eventi collaterali, mappa e informazioni. Ingresso libero.">
+<meta name="theme-color" content="#662200">
+<meta property="og:title" content="65ª Mostra della Ceramica — Castellamonte 2026">
+<meta property="og:description" content="22 agosto / 13 settembre 2026. Ingresso libero. Sedi, programma e mappa.">
+<meta property="og:type" content="website">
+<!-- [MODIFICA] dopo il primo deploy, sostituire con l'indirizzo pubblico completo -->
+<link rel="canonical" href="https://mostra-ceramica-castellamonte.onrender.com/">
+<meta property="og:url" content="https://mostra-ceramica-castellamonte.onrender.com/">
+<meta property="og:image" content="https://mostra-ceramica-castellamonte.onrender.com/assets/locandina.jpg">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&family=Lora:ital@0;1&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* palette design kit Comune di Castellamonte */
+  --cotto-scuro:#662200;
+  --cotto:#8C3A14;
+  --cotto-chiaro:#B96B3E;
+  --sabbia:#F5EFE8;
+  --avorio:#FBF8F5;
+  --inchiostro:#1B1C1E;
+  --grigio:#5B6166;
+  --bordo:#DCD2C7;
+  --verde:#1B7A3E;
+  --giallo:#C9A227;
+  --r:6px;
+  --max:1000px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{animation:none!important; transition:none!important}}
+body{
+  margin:0; background:var(--avorio); color:var(--inchiostro);
+  font-family:'Titillium Web','Segoe UI',Roboto,Arial,sans-serif;
+  font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; display:block; height:auto}
+a{color:var(--cotto-scuro)}
+.wrap{width:100%; max-width:var(--max); margin:0 auto; padding:0 20px}
+.eyebrow{
+  font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase;
+  color:var(--cotto); margin:0 0 8px
+}
+h1,h2,h3{margin:0; font-weight:700; line-height:1.25; letter-spacing:.2px}
+h2{
+  font-size:22px; color:var(--cotto-scuro);
+  border-left:6px solid var(--cotto); padding-left:10px; margin:0 0 10px
+}
+h3{font-size:18px; font-weight:600; color:var(--cotto-scuro)}
+p{margin:0 0 14px}
+section{padding:40px 0 4px}
+.sez-intro{color:var(--grigio); font-size:15px; max-width:64ch; margin-bottom:22px}
+a:focus-visible,button:focus-visible,.mk:focus-visible{outline:3px solid var(--giallo); outline-offset:2px}
+
+/* ---------- NAV ---------- */
+.nav{
+  position:sticky; top:0; z-index:50; background:var(--avorio);
+  border-bottom:1px solid var(--bordo)
+}
+.nav-in{display:flex; gap:8px; align-items:center; overflow-x:auto; padding:10px 14px; scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav a{
+  flex:0 0 auto; text-decoration:none; color:var(--cotto-scuro); background:#fff;
+  border:1px solid var(--bordo); border-radius:4px; padding:7px 14px;
+  font-size:14px; font-weight:600; white-space:nowrap
+}
+.nav a.on{background:var(--cotto-scuro); color:#fff; border-color:var(--cotto-scuro)}
+
+/* ---------- TESTATA ---------- */
+.hero{background:var(--cotto-scuro); color:#fff; padding:30px 0 0}
+.hero .eyebrow{color:#E9C9AE}
+.hero h1{font-size:clamp(28px,8vw,42px); line-height:1.15; margin:0 0 6px}
+.hero h1 .ord{color:#E9C9AE}
+.hero h1 .luogo{
+  display:block; font-size:14px; font-weight:600; letter-spacing:1.4px;
+  text-transform:uppercase; color:#F0E4DA; margin-top:12px
+}
+.hero p.claim{color:#F0E4DA; font-size:16px; max-width:52ch; margin:16px 0 20px}
+.datebar{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 20px}
+.date-tile{
+  background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.28);
+  border-radius:4px; padding:9px 13px; min-width:104px
+}
+.date-tile b{display:block; font-size:18px; line-height:1.2}
+.date-tile span{
+  font-family:'Roboto Mono',Consolas,monospace; font-size:11px;
+  letter-spacing:.8px; text-transform:uppercase; color:#E4D2C4
+}
+.cta{display:flex; flex-wrap:wrap; gap:10px; padding-bottom:26px}
+.btn{display:inline-block; text-decoration:none; border-radius:4px; padding:13px 24px; font-weight:600; font-size:15px}
+.btn-p{background:#fff; color:var(--cotto-scuro)}
+.btn-s{background:transparent; color:#fff; border:2px solid rgba(255,255,255,.6)}
+.locandina{background:#fff; padding:16px 16px 20px; border-radius:var(--r) var(--r) 0 0}
+.locandina img{border-radius:4px; margin:0 auto}
+.locandina figcaption{
+  font-size:12px; letter-spacing:.6px; text-transform:uppercase;
+  color:var(--grigio); text-align:center; margin-top:12px
+}
+.firma{font-family:Lora,Georgia,'Times New Roman',serif; font-style:italic; font-size:17px; color:var(--cotto-scuro)}
+
+/* ---------- SCHEDE ---------- */
+.griglia{display:grid; gap:16px; grid-template-columns:1fr; margin-bottom:16px}
+.card{
+  background:#fff; border:1px solid var(--bordo); border-radius:var(--r);
+  padding:18px 18px 20px; scroll-margin-top:74px
+}
+.card.on{border-color:var(--cotto); box-shadow:0 0 0 3px rgba(140,58,20,.18)}
+.num{
+  display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px;
+  border-radius:4px; background:var(--cotto-scuro); color:#fff;
+  font-weight:700; font-size:17px; margin-bottom:10px
+}
+.num.privato{background:#fff; color:var(--cotto-scuro); border:2px solid var(--cotto)}
+.card h3{margin-bottom:8px}
+.card p{font-size:15px; margin-bottom:10px}
+.card p:last-child{margin-bottom:0}
+.indirizzo{
+  font-family:'Roboto Mono',Consolas,monospace; font-size:12px;
+  color:var(--grigio); text-transform:uppercase; letter-spacing:.4px
+}
+.lista-semplice{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.lista-semplice li{
+  background:#fff; border:1px solid var(--bordo); border-radius:var(--r);
+  padding:12px 14px; font-size:15px; font-weight:600; display:flex; gap:10px; align-items:baseline
+}
+.lista-semplice li span{font-family:'Roboto Mono',Consolas,monospace; font-size:13px; color:var(--cotto)}
+.lista-semplice li em{font-style:normal; font-weight:400; color:var(--grigio); font-size:14px}
+
+/* ---------- MAPPA ---------- */
+.mappa-box{background:#fff; border:1px solid var(--bordo); border-radius:var(--r); padding:12px}
+.mappa-box svg{width:100%; height:auto; display:block; border-radius:4px}
+.mk{cursor:pointer}
+.mk:hover circle.pin,.mk:focus-visible circle.pin{stroke:var(--giallo); stroke-width:4}
+.mk text{font-weight:700; pointer-events:none}
+.mk .etichetta{font-weight:600; font-size:13px; fill:#1B1C1E}
+.legenda{display:flex; flex-wrap:wrap; gap:16px; margin-top:12px; font-size:14px; color:var(--grigio)}
+.legenda i{display:inline-block; width:13px; height:13px; border-radius:3px; margin-right:6px; vertical-align:-1px}
+.nota{
+  font-size:14px; color:var(--inchiostro); background:var(--sabbia);
+  border-left:4px solid var(--cotto); border-radius:0 var(--r) var(--r) 0;
+  padding:14px 16px; margin-top:16px
+}
+
+/* ---------- PROGRAMMA ---------- */
+.filtri{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 18px}
+.filtri button{
+  font-family:inherit; font-size:14px; font-weight:600; cursor:pointer;
+  background:#fff; border:1px solid var(--bordo); color:var(--cotto-scuro);
+  border-radius:4px; padding:9px 16px
+}
+.filtri button[aria-pressed="true"]{background:var(--cotto-scuro); color:#fff; border-color:var(--cotto-scuro)}
+.giorno{background:#fff; border:1px solid var(--bordo); border-radius:var(--r); margin-bottom:12px; overflow:hidden}
+.giorno[hidden]{display:none}
+.g-head{display:flex; align-items:center; gap:12px; padding:12px 16px; background:var(--sabbia); border-bottom:1px solid var(--bordo)}
+.g-data{flex:0 0 auto; text-align:center; background:var(--cotto-scuro); color:#fff; border-radius:4px; padding:6px 10px; min-width:54px}
+.g-data b{display:block; font-size:20px; line-height:1.1}
+.g-data span{font-family:'Roboto Mono',Consolas,monospace; font-size:11px; letter-spacing:.8px; text-transform:uppercase; color:#E4D2C4}
+.g-gio{font-size:13px; letter-spacing:1px; text-transform:uppercase; color:var(--cotto); font-weight:700}
+.eventi{margin:0; padding:4px 16px 14px}
+.ev{padding:13px 0; border-bottom:1px solid var(--bordo)}
+.ev:last-child{border-bottom:0; padding-bottom:2px}
+.ev>p:first-child{margin-bottom:6px}
+.ora{
+  font-family:'Roboto Mono',Consolas,monospace; font-weight:700; font-size:13px;
+  color:var(--cotto-scuro); background:var(--sabbia); border-radius:3px; padding:3px 8px; margin-right:8px
+}
+.dove{font-size:14px; color:var(--grigio); font-weight:600}
+.ev h3{font-size:17px; margin:0 0 4px}
+.ev p{font-size:15px; margin:0}
+.tag{
+  display:inline-block; font-size:12px; font-weight:700; letter-spacing:.6px;
+  text-transform:uppercase; color:var(--cotto-scuro); background:var(--sabbia);
+  border-radius:3px; padding:4px 10px; margin-top:8px
+}
+
+/* ---------- INFORMAZIONI ---------- */
+.info-griglia{display:grid; gap:16px}
+.info-card{background:#fff; border:1px solid var(--bordo); border-radius:var(--r); padding:18px}
+.info-card h3{margin-bottom:10px}
+.orari{list-style:none; margin:0; padding:0}
+.orari li{display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid var(--bordo); font-size:15px}
+.orari li:last-child{border-bottom:0}
+.orari b{font-family:'Roboto Mono',Consolas,monospace; font-size:14px; color:var(--cotto-scuro)}
+.gratis{
+  display:inline-block; background:#E4F1E9; color:var(--verde); font-weight:700; font-size:12px;
+  letter-spacing:.6px; text-transform:uppercase; border-radius:3px; padding:5px 12px; margin-bottom:12px
+}
+.contatti{list-style:none; margin:0; padding:0; font-size:15px}
+.contatti li{padding:6px 0}
+.contatti a{font-weight:600}
+footer{background:var(--cotto-scuro); color:#F0E4DA; margin-top:40px; padding:28px 0; font-size:13px; line-height:1.6}
+footer strong{color:#fff}
+@media (min-width:720px){
+  .wrap{padding:0 28px}
+  section{padding:56px 0 4px}
+  .griglia{grid-template-columns:repeat(2,1fr)}
+  .info-griglia{grid-template-columns:repeat(3,1fr)}
+  .hero{padding-top:44px}
+  .hero-in{display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:end}
+  .locandina{border-radius:var(--r) var(--r) 0 0}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Sezioni della pagina">
+  <div class="nav-in">
+    <a href="#luoghi">Dove</a>
+    <a href="#mappa">Mappa</a>
+    <a href="#programma">Programma</a>
+    <a href="#installazioni">Installazioni</a>
+    <a href="#info">Orari e info</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">Castellamonte &middot; dal 1961</p>
+      <h1><span class="ord">65ª</span> Mostra<br>della Ceramica
+        <span class="luogo">Mostra Internazionale</span>
+      </h1>
+      <p class="claim">Ventitré giorni di ceramica contemporanea in tutto il concentrico: sei sedi pubbliche, i laboratori e le botteghe dei ceramisti, concerti, conferenze e passeggiate notturne.</p>
+      <div class="datebar">
+        <div class="date-tile"><span>Apertura</span><b>22 agosto</b></div>
+        <div class="date-tile"><span>Chiusura</span><b>13 settembre</b></div>
+        <div class="date-tile"><span>Anno</span><b>2026</b></div>
+        <div class="date-tile"><span>A cura di</span><b>G. Bertero</b></div>
+      </div>
+      <div class="cta">
+        <a class="btn btn-p" href="#programma">Vedi il programma</a>
+        <a class="btn btn-s" href="#mappa">Apri la mappa</a>
+      </div>
+    </div>
+    <figure class="locandina">
+      <img src="assets/locandina.jpg" width="950" height="1970" alt="Locandina della 65ª Mostra della Ceramica di Castellamonte, 22 agosto - 13 settembre 2026, a cura di Giuseppe Bertero. Sedi: Palazzo Botton, Rotonda Antonelliana, Centro Congressi Piero Martinetti, Orto Sociale, Liceo Artistico Statale Felice Faccio, punti espositivi privati.">
+      <figcaption>La locandina ufficiale della manifestazione</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+
+<section id="curatore" class="wrap">
+  <p class="eyebrow">Il saluto del curatore</p>
+  <h2>Sessantacinque edizioni</h2>
+  <p>Sessantacinque edizioni rappresentano un traguardo di straordinario valore culturale e testimoniano la vitalità di una manifestazione che, dal 1961, continua a rinnovarsi mantenendo salde le proprie radici nella tradizione ceramica di Castellamonte. Nel corso dei decenni la Mostra ha saputo evolversi insieme ai linguaggi dell'arte contemporanea, conservando al tempo stesso il forte legame con il patrimonio storico e produttivo che caratterizza il territorio.</p>
+  <p>La 65ª Mostra Internazionale della Ceramica non celebra soltanto un importante anniversario, ma conferma la capacità di Castellamonte di essere laboratorio di idee, luogo di incontro e propulsore della cultura ceramica contemporanea. Un traguardo significativo che guarda al futuro con fiducia ed entusiasmo, nella consapevolezza della propria storia e della responsabilità di continuare a promuovere l'eccellenza artistica e culturale che da oltre sei decenni caratterizza questa manifestazione.</p>
+  <p class="firma">Giuseppe Bertero</p>
+</section>
+
+<section id="luoghi" class="wrap">
+  <p class="eyebrow">1 &ndash; 6 &middot; Sedi pubbliche</p>
+  <h2>I luoghi della Mostra</h2>
+  <p class="sez-intro">Le sei sedi principali sono tutte nel concentrico e si visitano a piedi. Ingresso libero in tutte le sedi.</p>
+
+  <div class="griglia">
+    <article class="card" id="p1">
+      <span class="num">1</span>
+      <h3>Palazzo Botton</h3>
+      <p>Il concorso <strong>"Ceramics in Love"</strong> è giunto alla sua ottava edizione, con opere provenienti da 26 paesi, dall'Italia a Cina, Giappone e Taiwan, passando per numerosi Paesi europei, asiatici e americani. La ceramica si conferma linguaggio universale capace di unire culture e sensibilità differenti. Le opere selezionate offrono al pubblico una significativa panoramica sulla ricerca ceramica contemporanea, mettendo a confronto esperienze artistiche diverse e favorendo un dialogo creativo che rappresenta uno degli elementi più preziosi della manifestazione.</p>
+      <p>Sempre a Palazzo Botton, al piano nobile, l'<strong>omaggio alla Francia</strong>: sono presenti alcuni pezzi storici del Museo del Gres di Saint Amand en Puisaye.</p>
+      <p>Tra gli appuntamenti più significativi di questa edizione figura l'<strong>omaggio a Renzo Igne</strong>, artista, scultore, ceramista e apprezzato insegnante castellamontese, a venticinque anni dalla sua scomparsa. Un ulteriore appuntamento di particolare rilievo sarà il <strong>Balcone dell'Arte</strong> di Palazzo Botton, un luogo di grande fascino, dedicato quest'anno a <strong>Brenno Pesci</strong>, scultore della ceramica tra le figure più significative del panorama artistico castellamontese e piemontese. Da quest'anno prende inoltre il via l'allestimento della prestigiosa <strong>Collezione Civica</strong> delle opere storiche conservate a Palazzo Botton: un primo e importante approccio per un'esposizione museale permanente, tale da dare nuova visibilità allo straordinario corpus storico e artistico delle opere.</p>
+    </article>
+
+    <article class="card" id="p2">
+      <span class="num">2</span>
+      <h3>Palazzo Antonelli</h3>
+      <p>Tra le belle arcate del Palazzo Antonelli, sede del Comune, fanno bella mostra di sé le famose Stufe di Castellamonte, dal design classico a quello contemporaneo.</p>
+    </article>
+
+    <article class="card" id="p3">
+      <span class="num">3</span>
+      <h3>Rotonda Antonelliana</h3>
+      <p>Anche per questa edizione è riproposto il progetto <strong>"Ritorno alla Rotonda Antonelliana"</strong>, una legittima restituzione al luogo dove la Mostra ebbe i suoi natali nel lontano 1961 e portata avanti ininterrottamente fino ad oggi, tranne la pausa del 2020 per le ben note cause della pandemia.</p>
+      <p>Prosegue inoltre il progetto della Rotonda Antonelliana, luogo simbolico della nascita della Mostra, che ancora una volta accoglie installazioni e opere di grande impatto visivo di 20 artisti italiani e stranieri. Le suggestive architetture incompiute di Alessandro Antonelli si trasformano in uno scenario unico nel quale la ceramica dialoga con lo spazio, la luce e il paesaggio, offrendo ai visitatori un'esperienza coinvolgente e memorabile.</p>
+    </article>
+
+    <article class="card" id="p4">
+      <span class="num">4</span>
+      <h3>Centro Congressi "Piero Martinetti"</h3>
+      <p>Al primo piano si possono ammirare le <strong>"Ceramiche Sonore"</strong> dei vari concorsi annuali, presentate insieme ai fischietti in terracotta raccolti da Mario Giani, in arte "Clizia".</p>
+      <p>In questa sede è presente una raffinata sezione di <strong>Design</strong>, con opere molto originali che non mancheranno di sorprendere i visitatori. Al piano terra, come da consolidata consuetudine, le <strong>Ceramiche da Indossare</strong> a cura del C.N.A.</p>
+    </article>
+
+    <article class="card" id="p5">
+      <span class="num">5</span>
+      <h3>Liceo Artistico Statale "Felice Faccio"</h3>
+      <p>Gli studenti del Liceo Artistico Statale "Felice Faccio" di Castellamonte presenteranno le opere delle diverse sezioni che lo caratterizzano, nel loro rinnovato edificio.</p>
+    </article>
+
+    <article class="card" id="p6">
+      <span class="num">6</span>
+      <h3>Orto Sociale di Camillo</h3>
+      <p>Nello spazio pubblico curato e recuperato grazie al lavoro di volontari e associazioni si potrà visitare l'installazione <strong>ABRACADABRA: i miracoli sono le persone</strong> e la mostra di Dante Fuoco <strong>"Se mi coltivi, frutto"</strong>.</p>
+    </article>
+  </div>
+</section>
+
+<section id="privati" class="wrap">
+  <p class="eyebrow">7 &ndash; 15 &middot; Punti espositivi privati</p>
+  <h2>Laboratori e botteghe</h2>
+  <p class="sez-intro">Le fornaci, gli showroom e i laboratori dei ceramisti che aprono al pubblico per tutta la durata della Mostra.</p>
+
+  <div class="griglia">
+    <article class="card" id="p7">
+      <span class="num privato">7</span>
+      <h3>Centro Ceramico Fornace Pagliero</h3>
+      <p>Si rinnova anche quest'anno il sodalizio espositivo con la Fornace Pagliero di Castellamonte, con il suo artefice Daniele Chechi, che nei suoi suggestivi ambienti industriali ospita tre eventi della programmazione di Kéramos 2026. Nel nuovo corpo fabbrica vengono esposte le opere di Roberto Gaiezza, Giulia Alberti, Giovanni Matano, il gruppo di lavoro legato a Giovanni Crippa e ancora Dante Fuoco, Brenno Pesci, Giovanni Alberti, Ravizza.</p>
+      <p><strong>Non dimenticate di visitare i Castellieri a Sant'Anna Boschi.</strong></p>
+    </article>
+
+    <article class="card" id="p8">
+      <span class="num privato">8</span>
+      <h3>Cantiere delle Arti</h3>
+      <p>Sandra Baruzzi presenta la collezione inedita <strong>"PAESAGGI PULSANTI"</strong>, Guglielmo Marthyn espone la raccolta <strong>"MELODIE"</strong>, Davide Quagliolo propone oggetti foggiati al tornio.</p>
+    </article>
+
+    <article class="card" id="p9">
+      <span class="num privato">9</span>
+      <h3>Showroom Il Girotondo</h3>
+      <p>Brenno Pesci presenta <strong>"Terre Rare"</strong>.</p>
+    </article>
+
+    <article class="card" id="p10">
+      <span class="num privato">10</span>
+      <h3>Temporary Shop 2.0</h3>
+      <p class="indirizzo">via Educ 20</p>
+      <p>Katia Gianotti e Maria Teresa Rosa presentano le loro opere.</p>
+    </article>
+
+    <article class="card" id="p11">
+      <span class="num privato">11</span>
+      <h3>Expo Collettivo</h3>
+      <p class="indirizzo">via Educ 35</p>
+      <p>Esposizione delle stufe de La Castellamonte e le opere di alcuni suoi artigiani: Roberto Perino, Francesca Formia, Roberto Castellano, Luca Gris, Marco Gaudio e Roberto Bissacco.</p>
+    </article>
+
+    <article class="card" id="p12">
+      <span class="num privato">12</span>
+      <h3>La vetrina di Renzo Igne</h3>
+      <p class="indirizzo">via C. Botta 7</p>
+      <p>Gianmatteo Lopopolo espone alcuni suoi fischietti in quello che è stato il laboratorio di Renzo Igne e che conserva ancora molti pezzi e le sue prove colore.</p>
+    </article>
+  </div>
+
+  <ul class="lista-semplice">
+    <li id="p13"><span>13</span> Ceramiche Castellamonte</li>
+    <li id="p14"><span>14</span> Ceramiche Grandinetti</li>
+    <li id="p15"><span>15</span> Castellamonte Ri-Crea <em>&mdash; Cròta 'd Giòse</em></li>
+  </ul>
+
+  <div class="nota">
+    <strong>Altri punti espositivi privati indicati in locandina:</strong> Ceramiche Cielle, Laboratorio Camerio (Home Restaurant e Castelletti), La Castellamonte, Fornace Pagliero 1814 (Gaiezza, Alberti, Matano, Crippa, Quaglia, Pesci).
+  </div>
+</section>
+
+<section id="mappa" class="wrap">
+  <p class="eyebrow">Orientarsi</p>
+  <h2>La mappa del concentrico</h2>
+  <p class="sez-intro">Tocca un numero per aprire la scheda del punto espositivo. Schema non in scala: serve a orientarsi tra le sedi, non a misurare le distanze.</p>
+
+  <div class="mappa-box">
+    <svg viewBox="0 0 640 600" role="img" aria-labelledby="mappa-tit mappa-desc">
+      <title id="mappa-tit">Mappa schematica del centro di Castellamonte con le sedi della Mostra</title>
+      <desc id="mappa-desc">Schema del concentrico con le sei sedi pubbliche numerate da 1 a 6 e alcuni punti espositivi privati.</desc>
+
+      <rect x="0" y="0" width="640" height="600" fill="#FBF8F5"/>
+      <!-- verde pubblico -->
+      <path d="M96 168 L262 150 L280 246 L120 268 Z" fill="#E4F1E9"/>
+      <path d="M470 452 L610 470 L600 552 L462 534 Z" fill="#E4F1E9"/>
+      <!-- isolati -->
+      <g fill="#F5EFE8">
+        <rect x="286" y="150" width="98" height="60" rx="6"/>
+        <rect x="300" y="228" width="120" height="52" rx="6"/>
+        <rect x="404" y="150" width="86" height="52" rx="6"/>
+        <rect x="286" y="300" width="120" height="76" rx="6"/>
+        <rect x="430" y="300" width="112" height="64" rx="6"/>
+        <rect x="150" y="300" width="112" height="80" rx="6"/>
+        <rect x="416" y="220" width="86" height="52" rx="6"/>
+        <rect x="180" y="430" width="150" height="76" rx="6"/>
+        <rect x="360" y="430" width="88" height="60" rx="6"/>
+      </g>
+      <!-- strade -->
+      <g stroke="#FFFFFF" stroke-width="17" fill="none" stroke-linecap="round">
+        <path d="M24 118 L270 138 L352 196 L410 214 L520 200 L616 150"/>
+        <path d="M292 108 L300 292 L318 420 L296 592"/>
+        <path d="M282 288 L520 296 L616 336"/>
+        <path d="M418 96 L424 214"/>
+        <path d="M24 340 L150 330 L282 316"/>
+        <path d="M330 428 L616 448"/>
+      </g>
+      <g stroke="#DCD2C7" stroke-width="1.4" fill="none">
+        <path d="M24 118 L270 138 L352 196 L410 214 L520 200 L616 150"/>
+        <path d="M292 108 L300 292 L318 420 L296 592"/>
+        <path d="M282 288 L520 296 L616 336"/>
+        <path d="M418 96 L424 214"/>
+        <path d="M24 340 L150 330 L282 316"/>
+        <path d="M330 428 L616 448"/>
+      </g>
+
+      <!-- etichette strade e luoghi -->
+      <g font-family="'Titillium Web', sans-serif" font-size="13" fill="#5B6166" font-weight="700">
+        <text x="60" y="112">via M. D'Azeglio</text>
+        <text x="432" y="112" transform="rotate(90 432 112)">via Botta</text>
+        <text x="332" y="284">via Educ</text>
+        <text x="536" y="322">via Giraudo</text>
+        <text x="348" y="422">via XXIV Aprile</text>
+        <text x="316" y="380" transform="rotate(90 316 380)">via Nigra</text>
+      </g>
+      <g font-family="'Titillium Web', sans-serif" font-size="13" fill="#1B1C1E" font-weight="700">
+        <text x="128" y="212">piazza Martiri</text>
+        <text x="128" y="228">della Libertà</text>
+        <text x="196" y="342">Ospedale</text>
+        <text x="300" y="176">piazza Zucca</text>
+        <text x="440" y="252">piazza della</text>
+        <text x="440" y="268">Repubblica</text>
+        <text x="378" y="466">Area mercato</text>
+        <text x="486" y="500">Ex stazione</text>
+      </g>
+      <!-- direzioni -->
+      <g font-family="'Roboto Mono', monospace" font-size="12" fill="#662200" font-weight="700">
+        <text x="14" y="96">↖ BORGIALLO</text>
+        <text x="560" y="132">IVREA ↗</text>
+        <text x="14" y="362">↙ CUORGNÈ</text>
+        <text x="238" y="584">RIVAROLO, TORINO ↓</text>
+      </g>
+
+      <!-- marker -->
+      <a class="mk" href="#p1" aria-label="1, Palazzo Botton">
+        <circle class="pin" cx="336" cy="180" r="20" fill="#662200"/>
+        <text x="336" y="187" text-anchor="middle" font-size="20" fill="#fff">1</text>
+        <text class="etichetta" x="336" y="145" text-anchor="middle">Palazzo Botton</text>
+      </a>
+      <a class="mk" href="#p2" aria-label="2, Palazzo Antonelli, Municipio">
+        <circle class="pin" cx="268" cy="252" r="20" fill="#662200"/>
+        <text x="268" y="259" text-anchor="middle" font-size="20" fill="#fff">2</text>
+        <text class="etichetta" x="268" y="292" text-anchor="middle">Municipio</text>
+      </a>
+      <a class="mk" href="#p3" aria-label="3, Rotonda Antonelliana">
+        <circle cx="338" cy="342" r="27" fill="#662200" opacity=".18"/>
+        <circle class="pin" cx="338" cy="342" r="21" fill="#662200"/>
+        <text x="338" y="349" text-anchor="middle" font-size="20" fill="#fff">3</text>
+        <text class="etichetta" x="338" y="390" text-anchor="middle">Rotonda Antonelliana</text>
+      </a>
+      <a class="mk" href="#p4" aria-label="4, Centro Congressi Piero Martinetti">
+        <circle class="pin" cx="452" cy="216" r="20" fill="#662200"/>
+        <text x="452" y="223" text-anchor="middle" font-size="20" fill="#fff">4</text>
+        <text class="etichetta" x="452" y="192" text-anchor="middle">Centro Congressi</text>
+      </a>
+      <a class="mk" href="#p5" aria-label="5, Liceo Artistico Felice Faccio">
+        <circle class="pin" cx="556" cy="292" r="20" fill="#662200"/>
+        <text x="556" y="299" text-anchor="middle" font-size="20" fill="#fff">5</text>
+        <text class="etichetta" x="556" y="266" text-anchor="middle">Liceo Faccio</text>
+      </a>
+      <a class="mk" href="#p6" aria-label="6, Orto Sociale di Camillo">
+        <circle class="pin" cx="540" cy="504" r="20" fill="#662200"/>
+        <text x="540" y="511" text-anchor="middle" font-size="20" fill="#fff">6</text>
+        <text class="etichetta" x="540" y="478" text-anchor="middle">Orto Sociale</text>
+      </a>
+      <a class="mk" href="#p10" aria-label="10, Temporary Shop 2.0, via Educ 20">
+        <circle class="pin" cx="352" cy="308" r="17" fill="#FFFFFF" stroke="#8C3A14" stroke-width="3"/>
+        <text x="352" y="315" text-anchor="middle" font-size="17" fill="#662200">10</text>
+      </a>
+      <a class="mk" href="#p11" aria-label="11, Expo Collettivo, via Educ 35">
+        <circle class="pin" cx="404" cy="312" r="17" fill="#FFFFFF" stroke="#8C3A14" stroke-width="3"/>
+        <text x="404" y="319" text-anchor="middle" font-size="17" fill="#662200">11</text>
+      </a>
+      <a class="mk" href="#p12" aria-label="12, La vetrina di Renzo Igne, via C. Botta 7">
+        <circle class="pin" cx="452" cy="132" r="17" fill="#FFFFFF" stroke="#8C3A14" stroke-width="3"/>
+        <text x="452" y="139" text-anchor="middle" font-size="17" fill="#662200">12</text>
+      </a>
+    </svg>
+
+    <div class="legenda">
+      <span><i style="background:#662200"></i>Sedi pubbliche 1&ndash;6</span>
+      <span><i style="background:#fff;border:2px solid #8C3A14"></i>Punti espositivi privati</span>
+      <span><i style="background:#E4F1E9"></i>Verde pubblico</span>
+    </div>
+  </div>
+
+  <div class="nota">
+    Schema non in scala, riprende la mappa del volantino. I punti espositivi 7, 9, 13, 14 e 15 si trovano fuori dal concentrico e non compaiono sulla mappa: le relative schede sono nella sezione <a href="#privati">Laboratori e botteghe</a>.
+  </div>
+</section>
+
+<section id="programma" class="wrap">
+  <p class="eyebrow">22 agosto &ndash; 26 settembre</p>
+  <h2>Gli eventi collaterali</h2>
+  <p class="sez-intro">Inaugurazioni, concerti, conferenze, passeggiate notturne e appuntamenti nelle frazioni. Gli eventi contrassegnati richiedono la prenotazione.</p>
+
+  <div class="filtri" role="group" aria-label="Filtra il programma">
+    <button type="button" data-f="tutti" aria-pressed="true">Tutto il programma</button>
+    <button type="button" data-f="agosto" aria-pressed="false">Agosto</button>
+    <button type="button" data-f="settembre" aria-pressed="false">Settembre</button>
+    <button type="button" data-f="prenotazione" aria-pressed="false">Su prenotazione</button>
+  </div>
+
+  <div id="lista-giorni">
+
+  <article class="giorno" data-mese="agosto" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>22</b><span>ago</span></div><div class="g-gio">Sabato</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">16.30</span><span class="dove">Piazza Martiri della Libertà / Rotonda Antonelliana</span></p>
+        <h3>Inaugurazione 65ª Mostra della Ceramica</h3>
+        <p>Con rinfresco offerto da Goretti e Azienda Agricola Val Malesina.</p>
+      </div>
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Rotonda Antonelliana</span></p>
+        <h3>Concerto di inaugurazione con Orchestra Melos</h3>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="agosto" data-pren="si">
+    <div class="g-head"><div class="g-data"><b>23</b><span>ago</span></div><div class="g-gio">Domenica</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">17.00</span><span class="dove">Filia</span></p>
+        <h3>Parole di Terra, 4ª edizione</h3>
+        <p>Letture inedite su argilla e ceramica e inaugurazione del pannello "Parole di Terra lascia tracce". Al termine cena all'Osteria di Filia.</p>
+        <span class="tag">Su prenotazione</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="agosto" data-pren="si">
+    <div class="g-head"><div class="g-data"><b>24</b><span>ago</span></div><div class="g-gio">Lunedì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">14.00</span><span class="dove">Fraz. S. Anna Boschi, Salone Parrocchiale</span></p>
+        <h3>"L'argilla e gli elementi: il gres orientale in Italia"</h3>
+        <p>Conferenza, un'esperienza piemontese, a cura di Giovanni Crippa.</p>
+        <span class="tag">Su prenotazione</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="agosto" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>25</b><span>ago</span></div><div class="g-gio">Martedì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Punti espositivi pubblici e privati</span></p>
+        <h3>Passeggiata notturna</h3>
+        <p>Visita guidata serale alla Mostra.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="agosto" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>26</b><span>ago</span></div><div class="g-gio">Mercoledì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Frazione Campo Canavese</span></p>
+        <h3>Visita in notturna al MiaCc</h3>
+        <p>Museo identitario all'Aperto di Campo Canavese.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="agosto" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>27</b><span>ago</span></div><div class="g-gio">Giovedì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">17.30</span><span class="dove">Orto Sociale di Camillo</span></p>
+        <h3>Inaugurazione dell'opera collettiva "Se mi coltivi, frutto"</h3>
+        <p>All'interno del percorso Coltivare Storie.</p>
+      </div>
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Centro Congressi P. Martinetti</span></p>
+        <h3>Presentazione del volume "Tradizioni identitarie"</h3>
+        <p>"Ceramiche di Castellamonte, Cavolo Verza di Montalto Dora" di Sandra Baruzzi e Maurizio Bertodatto.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="agosto" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>28</b><span>ago</span></div><div class="g-gio">Venerdì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">20.00</span><span class="dove">Piazza Martiri della Libertà</span></p>
+        <h3>Cena della Ceramica</h3>
+        <p>Organizzata dal Ristorante Tre Re con Goretti, Pan Belmonte, Il Crutin e i ceramisti locali.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="agosto" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>29</b><span>ago</span></div><div class="g-gio">Sabato</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">11.00 › 19.00</span><span class="dove">Frazione Muriaglio</span></p>
+        <h3>Porte d'Autore</h3>
+        <p>Pittori in attività.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="agosto" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>30</b><span>ago</span></div><div class="g-gio">Domenica</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">10.00</span><span class="dove">Piazza Martiri della Libertà</span></p>
+        <h3>Giornata del Torniante</h3>
+        <p>Dimostrazioni e laboratori di tornitura, decorazione e raku.</p>
+      </div>
+      <div class="ev">
+        <p><span class="ora">17.00</span><span class="dove">Muriaglio</span></p>
+        <h3>Presentazione di Porte d'Autore</h3>
+        <p>E del punto espositivo ceramico, con visita guidata.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>1</b><span>set</span></div><div class="g-gio">Martedì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Punti espositivi pubblici e privati</span></p>
+        <h3>Passeggiata notturna</h3>
+        <p>Visita guidata serale alla scoperta della Mostra.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="si">
+    <div class="g-head"><div class="g-data"><b>5</b><span>set</span></div><div class="g-gio">Sabato</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">9.30</span><span class="dove">Villa Castelnuovo</span></p>
+        <h3>Il Nigra Cantato, Festival Musica Popolare</h3>
+        <p>Inaugurazione del pannello ceramico a cura del Liceo Artistico F. Faccio, premiazione del 6° premio "Costantino Nigra", Cori in festa con Coro Bajolese, Cantori Salesi, Piccoli Cantori Salesi.</p>
+      </div>
+      <div class="ev">
+        <p><span class="ora">13.00</span></p>
+        <h3>Pranzo a cura di Cà dal Ghë e Azienda Agricola Valmalesina</h3>
+        <span class="tag">Su prenotazione</span>
+      </div>
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Scaricatore</span></p>
+        <h3>Concerto "Trouveur Valdotèn"</h3>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>6</b><span>set</span></div><div class="g-gio">Domenica</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">10.00 › 18.00</span><span class="dove">Concentrico</span></p>
+        <h3>Il Nigra Cantato, Festival Musica Popolare</h3>
+        <p>Con Libarmenk.</p>
+      </div>
+      <div class="ev">
+        <h3>Mangiar per Vie</h3>
+        <p>Percorso enogastronomico itinerante.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>8</b><span>set</span></div><div class="g-gio">Martedì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Punti espositivi pubblici e privati</span></p>
+        <h3>Passeggiata notturna</h3>
+        <p>Visita guidata serale alla Mostra.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>9</b><span>set</span></div><div class="g-gio">Mercoledì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">18.00</span><span class="dove">Palazzo Botton</span></p>
+        <h3>Festival "LeAltreNote", Mascoulisse Quartet</h3>
+        <p>"Cesellando il Suono".</p>
+      </div>
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Punti espositivi pubblici e privati</span></p>
+        <h3>Passeggiata notturna</h3>
+        <p>Visita guidata serale alla Mostra.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="si">
+    <div class="g-head"><div class="g-data"><b>11</b><span>set</span></div><div class="g-gio">Venerdì</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">19.00</span><span class="dove">Maison Massucco</span></p>
+        <h3>TerreRouge 65</h3>
+        <p>Appuntamento aperò tra champagne e arte in movimento.</p>
+        <span class="tag">Su prenotazione</span>
+      </div>
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Centro Congressi Martinetti</span></p>
+        <h3>"Dalla percezione casuale all'osservazione consapevole"</h3>
+        <p>Viaggio nell'espressione interiore. Conferenza a cura di ALADEI.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>12</b><span>set</span></div><div class="g-gio">Sabato</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">16.00</span><span class="dove">Centro Congressi P. Martinetti</span></p>
+        <h3>Premiazione della 5ª edizione del Concorso Nazionale Letterario ALADEI</h3>
+      </div>
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Rotonda Antonelliana</span></p>
+        <h3>Concerto "Motown Legends"</h3>
+        <p>Musica blues, soul e funky.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>13</b><span>set</span></div><div class="g-gio">Domenica</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">9.30</span><span class="dove">Concentrico</span></p>
+        <h3>9ª Cammin'Arte con punto colore</h3>
+        <p>E 7ª Giornata Volontariato e Sport in memoria di Silvano Chiartano.</p>
+      </div>
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Rotonda Antonelliana</span></p>
+        <h3>Concerto di chiusura con SISS Quartet</h3>
+      </div>
+    </div>
+  </article>
+
+  <article class="giorno" data-mese="settembre" data-pren="no">
+    <div class="g-head"><div class="g-data"><b>26</b><span>set</span></div><div class="g-gio">Sabato</div></div>
+    <div class="eventi">
+      <div class="ev">
+        <p><span class="ora">21.00</span><span class="dove">Centro Congressi P. Martinetti</span></p>
+        <h3>Premiazione Photo Contest "Scatti d'Argilla"</h3>
+      </div>
+    </div>
+  </article>
+
+  </div>
+  <p id="vuoto" hidden class="nota">Nessun evento corrisponde al filtro scelto.</p>
+</section>
+
+<section id="installazioni" class="wrap">
+  <p class="eyebrow">Tutto l'anno</p>
+  <h2>Le installazioni permanenti</h2>
+  <p class="sez-intro">Opere in ceramica collocate stabilmente in paese e nelle frazioni, visitabili liberamente anche fuori dal periodo della Mostra.</p>
+  <ul class="lista-semplice">
+    <li>Arco in cielo <em>&mdash; Arnaldo Pomodoro</em></li>
+    <li>Torre di Babele <em>&mdash; Silvio Vigliaturo</em></li>
+    <li>Bosco Incantato <em>&mdash; Rachele Bianchi</em></li>
+    <li>Monumento ai Piciei <em>&mdash; Sandra Baruzzi e Guglielmo Marthyn</em></li>
+    <li>Monumento alla stufa <em>&mdash; Ugo Nespolo</em></li>
+    <li>Racconti di Terre, 2011 <em>&mdash; Sandra Baruzzi e Guglielmo Marthyn</em></li>
+    <li>Albero, 2017 <em>&mdash; Allievi del Liceo Artistico Statale F. Faccio</em></li>
+    <li>Albero Ceramico <em>&mdash; Allievi del Liceo Artistico F. Faccio</em></li>
+    <li>Anfore <em>&mdash; Franz Stahler</em></li>
+    <li>Grande Pannello Creativo, 2018 <em>&mdash; Allievi del Liceo Artistico F. Faccio</em></li>
+    <li>Omaggio ad Arnaldo Pomodoro <em>&mdash; Associazione Artisti della Ceramica in Castellamonte</em></li>
+    <li>Stele dedicata a Costantino Nigra <em>&mdash; Roberto Perino</em></li>
+    <li>Interno Emerso <em>&mdash; Roberto Perino, opera vincitrice Ceramics in Love 2018</em></li>
+    <li>I Castelletti <em>&mdash; S. Anna Boschi</em></li>
+    <li>Dell'argilla e del fuoco (Lo sposalizio) <em>&mdash; Giacomo Lusso e Carlo Sipsz</em></li>
+    <li>Pannello murale "Castellamonte storia e tradizioni" <em>&mdash; Allievi Istituto 25 Aprile, Faccio</em></li>
+    <li>Madonna del Rosario, altorilievo <em>&mdash; via Massimo D'Azeglio 193</em></li>
+    <li>Monumento a Lebolo <em>&mdash; Maria Teresa Rosa</em></li>
+  </ul>
+</section>
+
+<section id="info" class="wrap">
+  <p class="eyebrow">Prima di partire</p>
+  <h2>Orari e informazioni</h2>
+  <div class="info-griglia">
+    <div class="info-card">
+      <h3>Quando</h3>
+      <span class="gratis">Ingresso libero</span>
+      <ul class="orari">
+        <li><span>Da martedì a venerdì</span><b>16 › 20</b></li>
+        <li><span>Sabato e domenica</span><b>10 › 20</b></li>
+        <li><span>Lunedì</span><b>chiuso</b></li>
+      </ul>
+    </div>
+    <div class="info-card">
+      <h3>Periodo</h3>
+      <p>Dal <strong>22 agosto</strong> al <strong>13 settembre 2026</strong>. Gli eventi collaterali proseguono fino al 26 settembre con la premiazione del photo contest.</p>
+      <p class="indirizzo">65ª edizione &middot; a cura di Giuseppe Bertero</p>
+    </div>
+    <div class="info-card">
+      <h3>Informazioni</h3>
+      <ul class="contatti">
+        <li><a href="mailto:cultura@comune.castellamonte.to.it">cultura@comune.castellamonte.to.it</a></li>
+        <li><a href="tel:+390124518721">0124 51 87 216</a> <span style="color:var(--grigio)">interno cultura</span></li>
+        <li><a href="tel:+393351404689">335 14 04 689</a></li>
+        <li>Facebook: <strong>Mostra della Ceramica Castellamonte</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>65ª Mostra Internazionale della Ceramica</strong><br>Castellamonte, 22 agosto &ndash; 13 settembre 2026 &middot; ingresso libero</p>
+    <p><strong>Comune di Castellamonte</strong><br>
+      Piazza Martiri della Libertà, 28 &middot; 10081 Castellamonte (TO)<br>
+      <a href="mailto:cultura@comune.castellamonte.to.it" style="color:#fff">cultura@comune.castellamonte.to.it</a> &middot;
+      <a href="tel:+390124518721" style="color:#fff">0124 5187216</a> &middot;
+      <a href="https://comune.castellamonte.to.it" style="color:#fff">comune.castellamonte.to.it</a>
+    </p>
+    <p>Contenuti tratti dal volantino ufficiale della manifestazione. Ultimo aggiornamento: 12 agosto 2026.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // filtro programma
+  var btns = document.querySelectorAll('.filtri button');
+  var giorni = document.querySelectorAll('#lista-giorni .giorno');
+  var vuoto = document.getElementById('vuoto');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      var f = b.dataset.f, visibili = 0;
+      giorni.forEach(function(g){
+        var ok = f === 'tutti'
+          || (f === 'prenotazione' && g.dataset.pren === 'si')
+          || g.dataset.mese === f;
+        g.hidden = !ok;
+        if (ok) visibili++;
+      });
+      vuoto.hidden = visibili > 0;
+    });
+  });
+
+  // evidenzia la scheda raggiunta dalla mappa
+  document.querySelectorAll('.mk').forEach(function(m){
+    m.addEventListener('click', function(){
+      var t = document.querySelector(m.getAttribute('href'));
+      if (!t) return;
+      document.querySelectorAll('.card.on').forEach(function(c){ c.classList.remove('on'); });
+      t.classList.add('on');
+      setTimeout(function(){ t.classList.remove('on'); }, 2600);
+    });
+  });
+
+  // voce di menu attiva
+  var voci = document.querySelectorAll('.nav a');
+  var sezioni = [].map.call(voci, function(a){ return document.querySelector(a.getAttribute('href')); });
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      var i = sezioni.indexOf(e.target);
+      voci.forEach(function(v, k){ v.classList.toggle('on', k === i); });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sezioni.forEach(function(s){ if (s) obs.observe(s); });
+})();
+</script>
+</body>
+</html>
